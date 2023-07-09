@@ -1,0 +1,2 @@
+# Mob farms
+It is possible to manually spawn Nether Mobs by using "Cursed Fertiliser" on nether rack blocks. Likewise other bonemeal fertilisers, this item can be used through node punchers, which makes it possible to build automatic mob farms. However, the fertiliser works only at heights below -5000 so it is possible to build those on the Nether.
