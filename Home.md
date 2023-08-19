@@ -10,4 +10,5 @@ Stealing, griefing and in general competition between players is permitted as so
 Due to some adopted mod limitations some recipes are not listed in the crafting guide. Those are:
 
 **Netherium Ingot**: Alloy one mithril ingot with 9 nether matter.
+
 **Cursed Fertiliser**: Alloy 20 fertilisers with 1 nether matter
